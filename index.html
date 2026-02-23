@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Meta básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Compufine - Automatización de WhatsApp con IA. Chatbots inteligentes para empresas. Setup en 48 horas.">
+    <meta name="keywords"
+        content="chatbot whatsapp, automatización, inteligencia artificial, whatsapp business api, compufine, ecuador">
+    <meta name="author" content="Compufine">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Compufine - Chatbots de WhatsApp con IA">
+    <meta property="og:description" content="Transforma tu atención al cliente con chatbots inteligentes 24/7">
+    <meta property="og:url" content="https://compufine.com">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_EC">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Compufine - Automatización WhatsApp con IA">
+    <meta name="twitter:description" content="Chatbots inteligentes para empresas">
+
+    <title>COMPUFINE | Automatización de WhatsApp con Inteligencia Artificial</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Space+Grotesk:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Background Canvas -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/images/logo.png" alt="Compufine Logo"
+                    onerror="this.src='https://placehold.co/200x50/07080c/00b8d4?text=COMPUFINE&font=space-grotesk'">
+            </a>
+            <nav class="nav-links">
+                <a href="#servicios">Servicios</a>
+                <a href="#proceso">Proceso</a>
+                <a href="#precios">Precios</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#contacto" class="btn btn-primary">Agenda una Demo</a>
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+                <h1 class="hero-title">
+                    Transformando Negocios con <br>
+                    <span class="gradient-text">Inteligencia Artificial</span>
+                </h1>
+                <p class="hero-subtitle">Automatización de WhatsApp · Chatbots Inteligentes · Soluciones Tech</p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn btn-primary btn-large">Agenda una Demo</a>
+                    <a href="#servicios" class="btn btn-secondary btn-large">Ver Servicios</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats section-padding">
+            <div class="container stats-container">
+                <div class="stat-item">
+                    <h3 class="stat-number">99.9<span class="stat-symbol">%</span></h3>
+                    <p class="stat-label">Uptime Garantizado</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">24<span class="stat-symbol">/7</span></h3>
+                    <p class="stat-label">Disponible</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">48<span class="stat-symbol">h</span></h3>
+                    <p class="stat-label">Horas Setup</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section-padding" id="servicios">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Nuestros Servicios</h2>
+                    <p>Soluciones avanzadas para escalar tu negocio</p>
+                </div>
+                <div class="services-grid">
+                    <!-- Service Card 1 -->
+                    <div class="glass-card service-card">
+                        <div class="card-icon">💬</div>
+                        <h3 class="card-title">Chatbots de WhatsApp con IA</h3>
+                        <p class="card-desc">Respuestas automáticas inteligentes 24/7 usando GPT-4 y modelos avanzados
+                        </p>
+                        <ul class="feature-list">
+                            <li>Respuestas en lenguaje natural</li>
+                            <li>Integración con bases de conocimiento</li>
+                            <li>Transferencia a humanos cuando es necesario</li>
+                            <li>Analytics en tiempo real</li>
+                        </ul>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="glass-card service-card">
+                        <div class="card-icon">⚙️</div>
+                        <h3 class="card-title">Automatización de Procesos</h3>
+                        <p class="card-desc">Conecta WhatsApp con tus sistemas CRM, ERP y bases de datos</p>
+                        <ul class="feature-list">
+                            <li>Sincronización automática</li>
+                            <li>Workflows personalizados con n8n</li>
+                            <li>Notificaciones inteligentes</li>
+                            <li>APIs y webhooks</li>
+                        </ul>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="glass-card service-card">
+                        <div class="card-icon">📊</div>
+                        <h3 class="card-title">Plataforma de Gestión</h3>
+                        <p class="card-desc">Dashboard completo para gestionar conversaciones y análisis</p>
+                        <ul class="feature-list">
+                            <li>Inbox unificado</li>
+                            <li>Multi-agente</li>
+                            <li>Reportes detallados</li>
+                            <li>Integraciones ilimitadas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process section-padding" id="proceso">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Cómo Funciona</h2>
+                    <p>Un proceso simple y efectivo para tu automatización</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-content glass-card">
+                            <h3>Consulta Inicial</h3>
+                            <p>Entendemos tus necesidades y objetivos de automatización</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-content glass-card">
+                            <h3>Diseño de Solución</h3>
+                            <p>Creamos flujos de conversación y workflows personalizados</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-content glass-card">
+                            <h3>Implementación</h3>
+                            <p>Setup completo y configuración en 48 horas</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-content glass-card">
+                            <h3>Optimización Continua</h3>
+                            <p>Mejoramos el rendimiento basado en datos reales</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Use Cases Section -->
+        <section class="use-cases section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Casos de Uso</h2>
+                    <p>Adaptable a cualquier tipo de industria</p>
+                </div>
+                <div class="cases-grid">
+                    <!-- Case 1 -->
+                    <div class="glass-card case-card">
+                        <div class="card-icon">🛒</div>
+                        <h3 class="card-title">E-commerce</h3>
+                        <ul class="simple-list">
+                            <li>Confirmaciones automáticas de pedidos</li>
+                            <li>Seguimiento de envíos</li>
+                            <li>Soporte post-venta</li>
+                            <li>Notificaciones de stock</li>
+                        </ul>
+                    </div>
+                    <!-- Case 2 -->
+                    <div class="glass-card case-card">
+                        <div class="card-icon">📅</div>
+                        <h3 class="card-title">Servicios</h3>
+                        <ul class="simple-list">
+                            <li>Agendamiento de citas</li>
+                            <li>Recordatorios automáticos</li>
+                            <li>FAQ inteligente</li>
+                            <li>Confirmaciones de servicio</li>
+                        </ul>
+                    </div>
+                    <!-- Case 3 -->
+                    <div class="glass-card case-card">
+                        <div class="card-icon">🎧</div>
+                        <h3 class="card-title">Soporte</h3>
+                        <ul class="simple-list">
+                            <li>Sistema de tickets</li>
+                            <li>Escalamiento inteligente</li>
+                            <li>Knowledge base integrada</li>
+                            <li>Multi-idioma</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Section -->
+        <section class="tech section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Tecnología de Vanguardia</h2>
+                    <p>Potenciamos tu automatización con las herramientas líderes del mercado global</p>
+                </div>
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon" style="color: #25D366;">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                </path>
+                            </svg>
+                        </div>
+                        <span class="tech-name">WhatsApp Business API</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon" style="color: #00B8D4;">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="14.31" y1="8" x2="20.05" y2="17.94"></line>
+                                <line x1="9.69" y1="8" x2="21.17" y2="8"></line>
+                                <line x1="7.38" y1="12" x2="13.12" y2="2.06"></line>
+                                <line x1="9.69" y1="16" x2="3.95" y2="6.06"></line>
+                                <line x1="14.31" y1="16" x2="2.83" y2="16"></line>
+                                <line x1="16.62" y1="12" x2="10.88" y2="21.94"></line>
+                            </svg>
+                        </div>
+                        <span class="tech-name">OpenAI GPT-4</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon" style="color: #00E676;">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="18" cy="5" r="3"></circle>
+                                <circle cx="6" cy="12" r="3"></circle>
+                                <circle cx="18" cy="19" r="3"></circle>
+                                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                            </svg>
+                        </div>
+                        <span class="tech-name">n8n Workflows</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon" style="color: #0066FF;">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <span class="tech-name">Chatwoot</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon" style="color: #A0A0B0;">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 12 12 17 22 12"></polyline>
+                                <polyline points="2 17 12 22 22 17"></polyline>
+                            </svg>
+                        </div>
+                        <span class="tech-name">Meta Business</span>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon" style="color: #00E676;">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                            </svg>
+                        </div>
+                        <span class="tech-name">Cloud Hosting</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing section-padding" id="precios">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Planes y Precios</h2>
+                    <p>Escala tu atención al cliente con el plan adecuado</p>
+                </div>
+                <div class="pricing-grid">
+                    <!-- Plan 1 -->
+                    <div class="glass-card pricing-card">
+                        <h3 class="plan-name">Plan Starter</h3>
+                        <div class="plan-price">Desde <span>$99</span>/mes</div>
+                        <ul class="feature-list">
+                            <li>1,000 conversaciones/mes</li>
+                            <li>1 número de WhatsApp</li>
+                            <li>Chatbot básico</li>
+                            <li>Soporte por email</li>
+                        </ul>
+                        <a href="#contacto" class="btn btn-outline btn-full">Empezar</a>
+                    </div>
+                    <!-- Plan 2 -->
+                    <div class="glass-card pricing-card featured">
+                        <div class="popular-badge">Más Popular</div>
+                        <h3 class="plan-name">Plan Business</h3>
+                        <div class="plan-price">Desde <span>$299</span>/mes</div>
+                        <ul class="feature-list">
+                            <li>5,000 conversaciones/mes</li>
+                            <li>3 números de WhatsApp</li>
+                            <li>IA avanzada con GPT-4</li>
+                            <li>Integraciones ilimitadas</li>
+                            <li>Soporte prioritario</li>
+                        </ul>
+                        <a href="#contacto" class="btn btn-primary btn-full">Empezar</a>
+                    </div>
+                    <!-- Plan 3 -->
+                    <div class="glass-card pricing-card">
+                        <h3 class="plan-name">Plan Enterprise</h3>
+                        <div class="plan-price">Personalizado</div>
+                        <ul class="feature-list">
+                            <li>Conversaciones ilimitadas</li>
+                            <li>Números ilimitados</li>
+                            <li>Soluciones a medida</li>
+                            <li>Soporte dedicado 24/7</li>
+                            <li>Onboarding personalizado</li>
+                        </ul>
+                        <a href="#contacto" class="btn btn-outline btn-full">Contactar</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contacto">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>¿Listo para automatizar?</h2>
+                        <p>Agenda una demo o escríbenos para conocer más sobre cómo podemos ayudar a tu empresa a crecer
+                            con IA.</p>
+
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <span class="detail-icon">✉️</span>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:compufine@hotmail.com">compufine@hotmail.com</a>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-icon">📱</span>
+                                <div>
+                                    <h4>WhatsApp</h4>
+                                    <a href="https://wa.me/593968016609" target="_blank">+593 968016609</a>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-icon">📍</span>
+                                <div>
+                                    <h4>Ubicación</h4>
+                                    <p>Portoviejo, Ecuador</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form glass-card">
+                        <form id="lead-form">
+                            <div class="form-group">
+                                <label for="name">Nombre completo *</label>
+                                <input type="text" id="name" name="name" required class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Empresa (Opcional)</label>
+                                <input type="text" id="company" name="company" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono / WhatsApp (Opcional)</label>
+                                <input type="tel" id="phone" name="phone" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensaje *</label>
+                                <textarea id="message" name="message" rows="4" required class="form-control"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Enviar Consulta</button>
+                            <p class="form-status"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section-padding">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="Compufine" class="footer-logo"
+                        onerror="this.src='https://placehold.co/150x40/07080c/00b8d4?text=COMPUFINE&font=space-grotesk'">
+                    <p class="footer-tagline">Automatización Inteligente para Empresas</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/593968016609" target="_blank" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="mailto:compufine@hotmail.com" aria-label="Email">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Empresa</h3>
+                    <a href="#servicios">Servicios</a>
+                    <a href="#proceso">Proceso</a>
+                    <a href="#precios">Precios</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <a href="privacy-policy.html">Política de Privacidad</a>
+                    <a href="terms-of-service.html">Términos de Servicio</a>
+                    <a href="data-deletion.html">Eliminación de Datos</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Compufine. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

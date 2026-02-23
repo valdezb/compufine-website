@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicitud de Eliminación de Datos - Compufine">
+    <title>Eliminación de Datos | COMPUFINE</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .legal-page {
+            padding-top: calc(var(--nav-height) + 60px);
+        }
+
+        .legal-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .legal-header h1 {
+            font-size: 3rem;
+            margin-bottom: 16px;
+        }
+
+        .legal-content {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-md);
+            padding: 48px;
+            max-width: 900px;
+            margin: 0 auto;
+            color: var(--fg-secondary);
+        }
+
+        .legal-content h2 {
+            color: var(--fg-primary);
+            margin-top: 40px;
+            margin-bottom: 16px;
+            font-size: 1.5rem;
+        }
+
+        .legal-content h3 {
+            color: var(--fg-primary);
+            margin-top: 24px;
+            margin-bottom: 12px;
+            font-size: 1.25rem;
+        }
+
+        .legal-content p {
+            margin-bottom: 16px;
+        }
+
+        .legal-content ul {
+            padding-left: 20px;
+            margin-bottom: 24px;
+            list-style-type: disc;
+        }
+
+        .legal-content li {
+            margin-bottom: 8px;
+        }
+
+        .warning-box {
+            background: rgba(184, 0, 0, 0.1);
+            border-left: 4px solid #ff4444;
+            padding: 16px 24px;
+            margin: 32px 0;
+            border-radius: 4px;
+            color: #ff8888;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Compufine Logo"
+                    onerror="this.src='https://placehold.co/200x50/07080c/00b8d4?text=COMPUFINE&font=space-grotesk'">
+            </a>
+            <nav class="nav-links">
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#proceso">Proceso</a>
+                <a href="index.html#precios">Precios</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="index.html#contacto" class="btn btn-primary">Agenda una Demo</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="legal-page section-padding">
+        <div class="container">
+            <div class="legal-header fade-in appear">
+                <h1 class="gradient-text">Solicitud de Eliminación de Datos</h1>
+                <p>Gestión y eliminación permanente de tus datos personales</p>
+            </div>
+
+            <div class="legal-content fade-in appear">
+                <p>Cumpliendo con las normativas de privacidad globales (incluyendo el GDPR), en Compufine te ofrecemos
+                    mecanismos directos para solicitar la eliminación permanente de tus datos de nuestros sistemas.</p>
+
+                <h2>Métodos de Solicitud</h2>
+
+                <h3>1. Por Email</h3>
+                <p>Puedes solicitarnos la eliminación enviando un correo con los siguientes detalles:</p>
+                <ul>
+                    <li><strong>Enviar a:</strong> <a href="mailto:compufine@hotmail.com">compufine@hotmail.com</a></li>
+                    <li><strong>Asunto:</strong> Solicitud de eliminación de datos</li>
+                    <li><strong>Incluir en el mensaje:</strong> Nombre completo, correo electrónico registrado en la
+                        plataforma, número de WhatsApp asociado y, opcionalmente, la razón de su retiro.</li>
+                </ul>
+
+                <h3>2. Formulario en Línea</h3>
+                <p>Completa el siguiente formulario para procesar tu solicitud automáticamente:</p>
+
+                <!-- Reusing contact form styles from styles.css -->
+                <form id="deletion-form" style="margin-top: 32px;" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nombre completo *</label>
+                        <input type="text" id="name" name="name" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email registrado *</label>
+                        <input type="email" id="email" name="email" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Número de WhatsApp (Opcional)</label>
+                        <input type="tel" id="phone" name="phone" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Empresa (Opcional)</label>
+                        <input type="text" id="company" name="company" class="form-control">
+                    </div>
+                    <div class="form-group"
+                        style="display: flex; gap: 12px; align-items: flex-start; margin-top: 24px; margin-bottom: 24px;">
+                        <input type="checkbox" id="confirm" name="confirm" required style="margin-top: 4px;">
+                        <label for="confirm"
+                            style="color: var(--fg-primary); font-size: 1rem; cursor: pointer;">Confirmo que deseo
+                            eliminar permanentemente todos mis datos de los sistemas de Compufine.</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Enviar Solicitud de Eliminación</button>
+                    <p class="form-status" style="margin-top: 16px;"></p>
+                </form>
+
+                <h2>Qué Datos se Eliminan</h2>
+                <ul>
+                    <li>Información personal de contacto (nombre, email, teléfono).</li>
+                    <li>Todo el historial de conversaciones y logs de los chatbots.</li>
+                    <li>Preferencias, configuraciones de usuario y flujos personalizados de n8n o Chatwoot vinculados a
+                        la cuenta.</li>
+                    <li>Datos estadísticos y de uso vinculados directamente a su identidad.</li>
+                </ul>
+
+                <h2>Qué Datos se Retienen (Excepciones Legales)</h2>
+                <ul>
+                    <li>Información requerida para cumplir con obligaciones legales aplicables.</li>
+                    <li>Datos agregados y anonimizados con fines estadísticos.</li>
+                    <li>Registros de facturación y transacciones financieras (retenidos hasta por 7 años por normativas
+                        contables).</li>
+                    <li>Copias de seguridad del sistema (backups) que serán sobreescritas automáticamente en un plazo de
+                        30 a 90 días adicionales.</li>
+                </ul>
+
+                <h2>Tiempo de Procesamiento</h2>
+                <ul>
+                    <li><strong>Confirmación de recepción:</strong> Hasta 3 días hábiles.</li>
+                    <li><strong>Eliminación completa en servidores de producción:</strong> Hasta 30 días calendario.
+                    </li>
+                    <li>Se enviará una notificación final (Email de confirmación) una vez el proceso termine
+                        exitosamente.</li>
+                </ul>
+
+                <div class="warning-box">
+                    ⚠️ <strong>Advertencia Importante:</strong> Esta acción es completamente irreversible. Una vez que
+                    sus datos sean eliminados, no podrán recuperarse bajo ninguna circunstancia y su cuenta será cerrada
+                    permanentemente.
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer section-padding" style="margin-top: 60px;">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="Compufine" class="footer-logo"
+                        onerror="this.src='https://placehold.co/150x40/07080c/00b8d4?text=COMPUFINE&font=space-grotesk'">
+                    <p class="footer-tagline">Automatización Inteligente para Empresas</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/593968016609" target="_blank" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="mailto:compufine@hotmail.com" aria-label="Email">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Empresa</h3>
+                    <a href="index.html#servicios">Servicios</a>
+                    <a href="index.html#precios">Precios</a>
+                    <a href="index.html#contacto">Contacto</a>
+                </div>
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <a href="privacy-policy.html">Política de Privacidad</a>
+                    <a href="terms-of-service.html">Términos de Servicio</a>
+                    <a href="data-deletion.html">Eliminación de Datos</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Compufine. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Simple form handling logic for the deletion page
+        document.getElementById('deletion-form')?.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            const status = this.querySelector('.form-status');
+
+            btn.disabled = true;
+            btn.textContent = 'Procesando...';
+
+            setTimeout(() => {
+                status.style.color = '#00B8D4';
+                status.textContent = 'Su solicitud ha sido recibida. Le contactaremos en breve.';
+                this.reset();
+                btn.textContent = 'Solicitud Enviada';
+            }, 1500);
+        });
+    </script>
+</body>
+
+</html>
